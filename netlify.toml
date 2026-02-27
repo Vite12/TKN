@@ -1,0 +1,10 @@
+# Netlify Build Configuration
+[build]
+  publish = "dist"
+  command = "npx vite build -c vite.config.netlify.ts"
+
+# Redirects for Single Page Application (wouter/react-router)
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
